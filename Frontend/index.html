@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Queue Management System</title>
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-title">
+        <span>🎟️</span>
+        <span>Queue Management System</span>
+        <span class="brand-badge">Full-Stack</span>
+      </a>
+      <div class="header-actions">
+        <a href="customer.html" class="btn btn-secondary btn-sm">Customer Portal</a>
+        <a href="admin-login.html" class="btn btn-primary btn-sm">Admin Portal</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <section class="card hero-card">
+      <div class="hero-icon">⏳</div>
+      <h1 class="hero-title">Welcome to Queue Flow</h1>
+      <p class="hero-desc">
+        A token-based digital queue system designed for modern service environments.
+        Generate customer tokens instantly, track real-time queue status, and manage customer flow with ease.
+      </p>
+
+      <div class="hero-actions">
+        <a href="customer.html" class="btn btn-primary" id="customerPortalBtn" style="padding: 0.9rem 2rem; font-size: 1.05rem;">
+          <span>👤</span>
+          <span>Customer: Get Token</span>
+        </a>
+        <a href="admin-login.html" class="btn btn-secondary" id="adminPortalBtn" style="padding: 0.9rem 2rem; font-size: 1.05rem;">
+          <span>🔒</span>
+          <span>Admin: Manage Queue</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Quick Features Overview -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">⚡</div>
+        <h3 style="font-size: 1.1rem; margin-bottom: 0.4rem;">Instant Token Issuance</h3>
+        <p style="color: var(--text-muted); font-size: 0.875rem;">
+          Customers enter their details and receive an immediate sequential token with privacy protection.
+        </p>
+      </div>
+
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">⏱️</div>
+        <h3 style="font-size: 1.1rem; margin-bottom: 0.4rem;">Real-Time Waiting Time</h3>
+        <p style="color: var(--text-muted); font-size: 0.875rem;">
+          Dynamic formula calculates estimated waiting minutes based on active customers ahead in line.
+        </p>
+      </div>
+
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">🛡️</div>
+        <h3 style="font-size: 1.1rem; margin-bottom: 0.4rem;">Secure Administration</h3>
+        <p style="color: var(--text-muted); font-size: 0.875rem;">
+          Role-protected staff dashboard powered by Spring Boot, BCrypt password security, and MySQL JDBC.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Queue Management System. Powered by Spring Boot, MySQL JDBC, and Vanilla Web Technologies.</p>
+  </footer>
+</body>
+</html>

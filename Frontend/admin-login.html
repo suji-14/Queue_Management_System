@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login - Queue Management System</title>
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-title">
+        <span>🎟️</span>
+        <span>Queue Management System</span>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-back">
+          <span>←</span>
+          <span>Back to Home</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="card" style="max-width: 440px; margin: 3rem auto;">
+      <div style="text-align: center; margin-bottom: 1.5rem;">
+        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🔐</div>
+        <h2 class="card-title">Administrator Login</h2>
+        <p class="card-subtitle">Sign in to control and manage service queue tokens</p>
+      </div>
+
+      <!-- Inline Alert Message Area -->
+      <div id="loginAlert"></div>
+
+      <form id="adminLoginForm" novalidate>
+        <div class="form-group">
+          <label for="username" class="form-label">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            class="form-input"
+            placeholder="e.g. admin"
+            required
+            autocomplete="username"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password" class="form-label">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            class="form-input"
+            placeholder="••••••••"
+            required
+            autocomplete="current-password"
+          />
+          <div class="form-help">Default development credentials: <code>admin / admin123</code></div>
+        </div>
+
+        <button type="submit" id="loginBtn" class="btn btn-primary" style="width: 100%; margin-top: 0.75rem;">
+          <span>Sign In to Dashboard</span>
+        </button>
+      </form>
+
+      <div style="margin-top: 1.5rem; text-align: center;">
+        <a href="index.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+          <span>← Back to Home Page</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Queue Management System. All administrative actions are secured via Spring Boot sessions.</p>
+  </footer>
+
+  <script src="Js/common.js"></script>
+  <script src="Js/admin.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      Admin.initLogin();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+CAPSTONE PROJECT WORK REPORT 
+ 
+Phase I 
+QUEUE MANAGEMENT SYSTEM
+ 
+ 
+                                 SUJITHA RS
+Submitted in partial fulfillment of the requirements for the degree of 
+ 
+Bachelor of Science in Artificial Intelligence & Data Science 
+ 
+ 
+Supervisor : Mr. M. Manoj M MCA, M.Phil., (Ph.D.)., 
+Assistant Professor Department of Artificial Intelligence & Data Science 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Artificial Intelligence & Data Science 
+ KPR College of Arts Science and Research 
+(Affiliated to Bharathiar University, Coimbatore) 
+Avinashi Road, Arasur, Coimbatore-641 407 
+ 
+ 
+MARCH 2026
+CAPSTONE PROJECT WORK REPORT 
+ 
+Phase-I  
+Bonafide Work Done by 
+ 
+SUJITHA RS 
+ 
+Reg. No: 2428K0403
+ 
+ 
+ 
+Dissertation submitted in partial fulfillment of the requirements for the award of Bachelor of Science in Artificial Intelligence & Data Science of Bharathiar University, Coimbatore-46. 
+ 
+ 
+ 
+ 
+ 
+ 
+Signature of the Supervisor 
+ 
+Signature of the HOD 
+[Mr. M. Manoj] 
+[Dr. G. Satyavathy] 
+ 
+ 
+Submitted for the Viva-Voce Examination held on   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Internal Examiner External Examiner
+ACKNOWLEDGEMENT 
+This acknowledgement to express my deepest gratitude for the support and guidance you have provided me during the course of my capstone project. 
+I would like to convey my profound gratitude to Dr. K. P. Ramaswamy, Founder and 
+Chairman of KPR College of Arts Science and Research and Dr. P. Geetha, Principal of KPR College of Arts Science and Research, for her endless support. I would also like to extend my sincere thanks to Dr. K. Pradeepa , Dean, School of Intelligent Systems & Data Science and our beloved Dr. K. Pradeepa, Associate Professor & Head of the Department, for providing the moral support and motivation throughout the project. 
+I'm extremely grateful to my supervisor (Guide Name), Assistant Professor, Department of Artificial Intelligence & Data Science for his valuable support. 
+Finally, I would like to express my heartfelt thanks to Dr. R. Nithya, Assistant Professor, Department of Artificial Intelligence & Data Science, Dr. M. Amsaveni, Assistant Professor, Department of Artificial Intelligence & Data Science, 
+Mrs. J. Rubadevi , Assistant Professor, Department of Artificial Intelligence & Data Science for being such an incredible mentor throughout my academic journey. I feel privileged to had the opportunity to learn from them, I am grateful for the valuable lessons and experiences that I have gained under your guidance.
+Index 
+ 
+Contents 
+Pg No 
+Introduction 
+4 
+Organization Profile
+5 
+System Specification
+6 
+Hardware Configuration
+7 
+Software Specification
+8 
+System Study
+9 
+Existing System
+10 
+Drawbacks
+11 
+Proposed System
+12 
+Features
+13 
+System Design and Development
+14 
+System Development
+15 
+Description of Modules
+16 
+Software Testing and Implementation
+17 
+Conclusion
+18 
+ 
+ 
+SYNOPSIS 
+Queue Management System using HTML, CSS, JavaScript and MySQL
+The Queue Management System is a web-based application developed to improve the process of handling customer queues in organizations where a large number of people require service. In many institutions such as banks, hospitals, government offices, and customer service centers, customers often experience long waiting times due to inefficient manual queue handling methods. Traditional systems usually involve physical lines or paper tokens, which can cause confusion, disorder, and delays in service delivery. To overcome these issues, an automated queue management solution is required to organize and control the flow of customers effectively.
+The proposed Queue Management System is designed using web technologies such as HTML, CSS, JavaScript, and MySQL. HTML is used to create the structure of the web pages, CSS is used to design and style the interface for better visual appearance, and JavaScript is used to implement dynamic functionalities such as token generation and queue updates. MySQL is used as the database to store and manage queue-related information such as token numbers, queue status, and service records. The system provides a user-friendly interface that allows administrators to manage queues efficiently while ensuring that customers are served in a systematic order.
+The system also maintains a digital record of queue activities in the database. This helps organizations monitor customer flow, track service performance, and analyze queue data for improving operational efficiency. Since the application is web-based, it can be accessed through standard web browsers, making it easy to implement without requiring complex installation procedures.
+ 
+ 
+ 
+ 
+Slide 1 – Title Slide 
+Title 
+QUEUE MANAGEMENT SYSTEM 
+Presented by SUJITHA RS
+II B.sc AIDS  
+KPR COLLEGE OF ARTS AND SCIENCE 
+ 
+ 
+ 
+          
+ 
+ 
+Slide 2 – Introduction 
+In modern organizations, efficient management of customer flow is essential to ensure smooth service delivery and maintain customer satisfaction. Many institutions such as hospitals, banks, government offices, service centers, and educational institutions experience heavy customer traffic on a daily basis. Without a proper system to manage queues, customers often face long waiting times, confusion about their turn, and dissatisfaction with the service process. Traditional manual queue management methods such as paper tokens or verbal announcements are inefficient, prone to errors, and difficult to manage when the number of customers increases.
+A Queue Management System (QMS) is designed to organize, monitor, and control customer queues effectively. The system helps reduce waiting time, improve service efficiency, and provide a better experience for both customers and staff. It allows customers to receive a token number when they arrive and wait for their turn in an organized manner while the service provider can easily call the next customer in line.
+The Queue Management System developed in this project is a web-based application created using HTML, CSS, JavaScript, and MySQL. The system enables organizations to manage customer queues digitally by generating token numbers, displaying current queue status, and allowing administrators to control the flow of customers through an interactive interface.
+The web-based nature of the system ensures that it can be accessed through any device with a browser without requiring complex installation procedures. The system is designed to be simple, efficient, and scalable so that it can be used in various service environments.
+The main objectives of this project are to:
+Reduce customer waiting time.
+Provide a systematic approach to queue handling.
+Improve operational efficiency.
+Provide real-time queue updates.
+Maintain records of queue transactions for monitoring and analysis.
+The Queue Management System simplifies the entire service process by automating the token generation and queue handling mechanisms. It minimizes human intervention, reduces errors, and improves service quality.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Organization Profile 
+The Queue Management System is designed for organizations that deal with large numbers of customers requiring service in an organized manner. Such organizations may include banks, hospitals, government service offices, customer service centers, universities, and other institutions where customers need to wait for their turn to receive service.
+In many service-based organizations, customers arrive randomly and wait in line for assistance. Managing this process manually can lead to confusion, inefficient service delivery, and dissatisfaction among customers. Therefore, organizations increasingly rely on digital systems to streamline their queue management operations.
+The organization that adopts this system aims to enhance operational efficiency and improve customer experience by implementing a structured queue management process. The Queue Management System allows the organization to:
+Track customer flow.
+Monitor service efficiency.
+Provide real-time queue updates.
+Reduce overcrowding at service counters.
+By implementing this system, the organization can provide faster and more reliable services while maintaining proper order and discipline in customer service areas.
+Furthermore, the system helps management analyze queue statistics, identify peak hours, and improve resource allocation to enhance service performance. The adoption of digital queue management technology reflects the organization’s commitment to modernization and customer satisfaction
+ 
+ 
+System Specification
+System specification refers to the technical requirements needed to develop and operate the Queue Management System. These specifications define the hardware and software components necessary for the proper functioning of the system.
+ Hardware Configuration
+The Queue Management System does not require highly sophisticated hardware since it is a lightweight web-based application. However, a minimum hardware configuration is necessary to ensure smooth system performance.
+Recommended hardware configuration includes:
+Processor: Intel Core i3 or aboveRAM: Minimum 4 GBHard Disk: 500 GB or aboveMonitor: Standard display monitorKeyboard and Mouse: Standard input devicesNetwork Connection: Required for accessing the web-based system
+The system can run on standard personal computers or laptops used by administrative staff. Since the system is web-based, it can also be accessed through multiple devices connected to the same network.
+Software Specification
+The software components used in developing the Queue Management System are simple yet powerful web technologies that enable efficient system functionality.
+Operating System: Windows 10 or aboveFrontend Technologies: HTML, CSS, JavaScriptBackend Database: MySQLWeb Browser: Google Chrome, Mozilla Firefox, or Microsoft EdgeDevelopment Tools: Visual Studio Code or any web development IDE
+HTML is used to structure the content of the web pages, CSS is used for styling and layout design, and JavaScript is used for implementing interactive functionalities. MySQL serves as the database system that stores queue records, token numbers, and other necessary information.
+These technologies were chosen because they are widely used, easy to implement, and suitable for building scalable web applications.
+ 
+ 
+ 
+ 
+System Study
+System study involves analyzing the current method of operation and identifying problems in the existing system. It also includes designing an improved system that addresses the limitations of the current approach.
+ Existing System
+In many organizations, queue management is handled manually. Customers are often required to stand in line or receive handwritten tokens when they arrive for service. Staff members manually monitor the queue and call customers based on their turn.
+This traditional method may work for small-scale operations but becomes inefficient when the number of customers increases. Manual queue management lacks proper organization and often leads to confusion among customers and staff.
+Some common characteristics of the existing system include:
+Manual token distribution
+Verbal announcements of queue numbers
+Lack of centralized monitoring
+No digital record of queue history
+Because of these limitations, the manual system becomes difficult to manage in busy environments.
+ Drawbacks
+The existing manual queue management system has several drawbacks that affect both customers and service providers.
+First, the manual process is time-consuming. Staff members must distribute tokens manually and continuously monitor the queue.
+Second, there is a high chance of human error. Tokens may be issued incorrectly, skipped, or duplicated.
+Third, customers often experience confusion about their turn since there is no clear digital display or tracking system.
+Fourth, the manual system cannot maintain historical data about queue operations. As a result, organizations cannot analyze customer flow or identify peak service hours.
+Another major drawback is customer dissatisfaction due to long waiting times and lack of transparency in queue management.
+These problems highlight the need for an automated system that can efficiently handle customer queue.
+Proposed System
+The proposed system introduces a digital Queue Management System designed to overcome the limitations of the existing manual process.
+The system automates token generation and queue handling using a web-based platform.
+Customers receive a unique token number when they enter the queue, and the system displays the current queue status in real time.
+Administrators can easily call the next customer using the system interface, ensuring that the queue moves smoothly and efficiently.
+The proposed system provides several benefits including improved organization, reduced waiting time, better customer satisfaction, and enhanced service efficiency.
+Features
+The Queue Management System includes several important features designed to simplify queue operations.
+Token Generation: Customers receive unique token numbers when they join the queue.
+Queue Display: The system shows the current token being served.
+Queue Tracking: The system keeps track of all tokens and their status.
+Admin Control: Staff members can call the next token easily.
+Database Storage: All queue information is stored securely in the database.
+User-Friendly Interface: The system provides a simple and intuitive interface for both customers and administrators.
+These features make the system efficient, reliable, and suitable for various service environments.
+ 
+ 
+ 
+ 
+ 
+System Design and Development
+System design is a critical phase in software development. It involves defining the architecture, data structures, interfaces, and components required to build the system.
+The design process ensures that the system functions efficiently and meets the requirements identified during the system study phase.
+ File Design
+File design refers to the organization and structure of files used within the system. In the Queue Management System, files are structured to separate frontend and backend components for better maintainability.
+Frontend files include HTML pages for structure, CSS files for styling, and JavaScript files for interactive functionality. These files work together to create a dynamic user interface.
+Backend operations involve communication with the MySQL database where queue information is stored. Proper file organization ensures that the system remains scalable and easy to maintain.
+ 
+ 
+ 
+ 
+ 
+   
+Input Design
+Input design focuses on the methods used to collect data from users. In the Queue Management System, input forms allow customers or administrators to enter necessary information such as service selection or token requests.
+The input interface is designed to be simple and user-friendly so that users can easily interact with the system. Validation mechanisms ensure that only valid data is entered into the system, reducing errors and improving reliability.
+ Output Design
+Output design refers to the way information is presented to users. The Queue Management System displays queue information clearly so that customers can easily understand their position in the queue.
+The system outputs include token numbers, current serving number, queue status updates, and administrative controls.
+The output interface is designed to provide clear and organized information using visual elements such as tables and status indicators.
+ Database Design
+Database design is an essential part of the system because it stores and manages all queue-related information.
+The Queue Management System uses MySQL to maintain data such as token numbers, queue status, timestamps, and service details.
+Proper database design ensures data consistency, security, and efficient retrieval of queue records.
+The database is structured using tables that store queue entries and their associated information. Relationships between tables ensure that the data remains organized and accessible.
+ 
+System Development
+System development involves implementing the system design using programming technologies.
+The Queue Management System was developed using HTML, CSS, JavaScript, and MySQL.
+HTML provides the structural layout of the web pages. CSS enhances the visual appearance of the system by applying styles and layout designs. JavaScript adds dynamic functionality such as token generation, queue updates, and user interaction. MySQL stores and manages all queue data in a structured database.
+The development process included interface design, database integration, functionality testing, and system optimization to ensure reliable performance.
+ Description of Modules
+The Queue Management System is divided into several modules to simplify system functionality.
+Token Generation ModuleThis module allows users to generate a new token when they join the queue. Each token is unique and stored in the database.
+Queue Display ModuleThis module shows the current queue status including tokens waiting and tokens currently being served.
+Admin Control ModuleThis module allows administrators to manage the queue by calling the next token and updating the service status.
+Database Management ModuleThis module handles the storage and retrieval of queue data from the MySQL database.
+Each module works together to ensure smooth and efficient queue management
+Software Testing and Implementation
+Software testing is an important phase in the development process that ensures the system works correctly and meets user requirements.
+Testing methods include functional testing, interface testing, and database testing to verify that all system components operate as expected.
+Implementation involves deploying the system in the organization where it will be used. During this phase, the system is installed, configured, and made accessible to users.
+Training may also be provided to administrators to help them operate the system efficiently.
+After successful implementation, the system becomes fully operational and begins managing queues in real-time.
+Conclusion
+The Queue Management System developed in this project provides an efficient and organized approach to handling customer queues in service-based environments. By replacing manual queue management with a digital solution, the system improves service efficiency, reduces waiting times, and enhances customer satisfaction.
+The use of web technologies such as HTML, CSS, JavaScript, and MySQL ensures that the system is lightweight, flexible, and accessible through standard web browsers. The modular design allows easy maintenance and future enhancements.
+Overall, the system demonstrates how simple web technologies can be used to solve real-world operational challenges in organizations that deal with large numbers of customers.
+ 

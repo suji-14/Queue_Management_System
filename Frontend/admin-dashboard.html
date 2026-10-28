@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Queue Management System</title>
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="brand-title">
+        <span>⚙️</span>
+        <span>Admin Dashboard</span>
+        <span class="brand-badge" id="adminUsernameDisplay">Admin</span>
+      </div>
+      <div class="header-actions">
+        <button id="refreshBtn" class="btn btn-secondary btn-sm" title="Refresh all tables">
+          <span>🔄</span>
+          <span>Refresh</span>
+        </button>
+        <button id="logoutBtn" class="btn btn-danger btn-sm">
+          <span>🚪</span>
+          <span>Logout</span>
+        </button>
+        <a href="index.html" class="btn btn-back">
+          <span>← Back to Home</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Inline Alert Area -->
+    <div id="dashboardAlert"></div>
+
+    <!-- Active Queue Section (WAITING & IN_PROGRESS) -->
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">Live Active Queue</h2>
+          <p class="card-subtitle">Customers currently waiting and in-service in FIFO order</p>
+        </div>
+        <span class="status-badge status-in_progress" id="activeQueueCount">0 active</span>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table">
+          <thead>
+            <tr>
+              <th style="width: 80px;">Position</th>
+              <th style="width: 110px;">Token ID</th>
+              <th>Customer</th>
+              <th style="width: 140px;">Status</th>
+            </tr>
+          </thead>
+          <tbody id="activeQueueTableBody">
+            <tr>
+              <td colspan="4" class="empty-state">
+                <div class="empty-state-icon">⏳</div>
+                <div class="empty-state-text">Loading active queue...</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- All Tokens Management Section -->
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">All Tokens & History</h2>
+          <p class="card-subtitle">Complete registry of generated tokens and lifecycle status controls</p>
+        </div>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table">
+          <thead>
+            <tr>
+              <th style="width: 100px;">Token ID</th>
+              <th>Customer Name</th>
+              <th>Phone Number</th>
+              <th style="width: 130px;">Status</th>
+              <th>Generated At</th>
+              <th style="width: 180px;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="allTokensTableBody">
+            <tr>
+              <td colspan="6" class="empty-state">
+                <div class="empty-state-icon">📋</div>
+                <div class="empty-state-text">Loading tokens...</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Queue Management System. All administrative operations communicate via Spring Boot REST APIs.</p>
+  </footer>
+
+  <script src="Js/common.js"></script>
+  <script src="Js/admin.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      Admin.initDashboard();
+    });
+  </script>
+</body>
+</html>

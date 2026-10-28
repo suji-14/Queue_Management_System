@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Dashboard - Queue Management System</title>
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-title">
+        <span>🎟️</span>
+        <span>Queue Management System</span>
+      </a>
+      <div class="header-actions">
+        <button id="refreshDashboardBtn" class="btn btn-secondary btn-sm" title="Refresh Status">
+          <span>🔄</span>
+          <span>Refresh</span>
+        </button>
+        <button id="getAnotherTokenBtn" class="btn btn-secondary btn-sm">
+          <span>➕</span>
+          <span>Get Another Token</span>
+        </button>
+        <a href="index.html" class="btn btn-back">
+          <span>← Back to Home</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Inline Alerts -->
+    <div id="dashboardAlert"></div>
+
+    <!-- Empty State if no token found -->
+    <div id="noTokenSection" class="card" style="display: none; text-align: center; padding: 3rem 1.5rem;">
+      <div style="font-size: 3rem; margin-bottom: 1rem;">🎫</div>
+      <h2 class="card-title">No Active Token</h2>
+      <p style="color: var(--text-muted); margin: 0.5rem 0 1.5rem 0;">
+        You do not currently have a token registered in this browser session.
+      </p>
+      <a href="customer.html" class="btn btn-primary">
+        <span>🎟️ Request a New Token</span>
+      </a>
+    </div>
+
+    <!-- Token Details Section -->
+    <div id="tokenDetailsSection">
+      <!-- Prominent Token Banner -->
+      <section class="token-hero-card">
+        <div class="token-big-label">Your Queue Token</div>
+        <div class="token-big-number" id="displayTokenNumber">#---</div>
+        <div id="displayStatusBadge">
+          <span class="status-badge status-waiting">WAITING</span>
+        </div>
+
+        <div class="token-meta-grid">
+          <div>
+            <div class="meta-item-label">Customer Name</div>
+            <div class="meta-item-value" id="displayCustomerName">---</div>
+          </div>
+          <div>
+            <div class="meta-item-label">Generated At</div>
+            <div class="meta-item-value" id="displayCreatedAt">---</div>
+          </div>
+          <div>
+            <div class="meta-item-label">Customers Ahead</div>
+            <div class="meta-item-value" id="customersAheadCount">Calculating...</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 1.5rem;">
+          <button id="cancelTokenBtn" class="btn btn-danger btn-sm">
+            <span>✖</span>
+            <span>Cancel My Token</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Estimated Waiting Time Card -->
+      <section class="estimate-card">
+        <div class="estimate-icon">⏱️</div>
+        <div class="estimate-info">
+          <div style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted);">
+            Estimated Wait Time
+          </div>
+          <div class="estimate-number" id="estimateMinutes">-- mins</div>
+          <div style="font-size: 0.95rem; font-weight: 600; color: var(--text-main); margin-top: 0.25rem;" id="estimateMessage">
+            Calculating position in queue...
+          </div>
+          <div class="estimate-sub" id="estimateDisclaimer">
+            Estimated waiting time is calculated based on average service time per customer and may vary.
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Active Queue Table -->
+      <section class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Current Queue Status</h2>
+            <p class="card-subtitle">Live order of customers currently waiting and being served</p>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table">
+            <thead>
+              <tr>
+                <th style="width: 80px;">Order</th>
+                <th style="width: 130px;">Token ID</th>
+                <th>Customer</th>
+                <th style="width: 140px;">Status</th>
+              </tr>
+            </thead>
+            <tbody id="customerQueueTableBody">
+              <tr>
+                <td colspan="4" class="empty-state">
+                  <div class="empty-state-icon">⏳</div>
+                  <div class="empty-state-text">Loading live queue...</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Queue Management System. Updates automatically every few seconds.</p>
+  </footer>
+
+  <script src="Js/common.js"></script>
+  <script src="Js/customer.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      Customer.initDashboard();
+    });
+  </script>
+</body>
+</html>

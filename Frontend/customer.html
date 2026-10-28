@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Token Request - Queue Management System</title>
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-title">
+        <span>🎟️</span>
+        <span>Queue Management System</span>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-back">
+          <span>←</span>
+          <span>Back to Home</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="card" style="max-width: 480px; margin: 3rem auto;">
+      <div style="text-align: center; margin-bottom: 1.5rem;">
+        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🎫</div>
+        <h2 class="card-title">Join the Queue</h2>
+        <p class="card-subtitle">Enter your contact details to receive your service token</p>
+      </div>
+
+      <!-- Inline Alert Area -->
+      <div id="customerAlert"></div>
+
+      <form id="customerTokenForm" novalidate>
+        <div class="form-group">
+          <label for="customerName" class="form-label">Full Name</label>
+          <input
+            type="text"
+            id="customerName"
+            name="customerName"
+            class="form-input"
+            placeholder="e.g. John Doe"
+            maxlength="100"
+            required
+            autocomplete="name"
+          />
+          <div class="form-help">Enter your real or preferred name (2-100 characters).</div>
+        </div>
+
+        <div class="form-group">
+          <label for="phoneNumber" class="form-label">Phone Number</label>
+          <input
+            type="tel"
+            id="phoneNumber"
+            name="phoneNumber"
+            class="form-input"
+            placeholder="e.g. 9876543210"
+            maxlength="20"
+            required
+            autocomplete="tel"
+          />
+          <div class="form-help">Stored securely for notifications (7-20 digits).</div>
+        </div>
+
+        <button type="submit" id="getTokenBtn" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem; padding: 0.85rem;">
+          <span>🎟️ Generate My Token</span>
+        </button>
+      </form>
+
+      <div style="margin-top: 1.5rem; text-align: center;">
+        <a href="index.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+          <span>← Back to Home Page</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Queue Management System. Your phone number is encrypted and never shared publicly.</p>
+  </footer>
+
+  <script src="Js/common.js"></script>
+  <script src="Js/customer.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      Customer.initRequestPage();
+    });
+  </script>
+</body>
+</html>
